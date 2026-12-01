@@ -1,0 +1,21 @@
+# Derleme çıktıları
+build/
+target/
+out/
+*.class
+
+# Çalışma zamanı logları (her çalıştırmada yeniden oluşur)
+outputs/logs/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
+
+# Kişisel hazırlık notları (rapor taslağı, video senaryosu)
+docs/

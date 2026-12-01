@@ -1,0 +1,12 @@
+{
+  "operation": "PCA.fit (150x4)",
+  "iterations_per_round": 2000,
+  "rounds": 7,
+  "warmup": 3000,
+  "median_ms_per_call": {
+    "Aspect'siz (doğrudan PCA)": 0.005658450000000001,
+    "Yalnızca TimingAspect": 0.01446565,
+    "5 aspect (bellek ölçümü kapalı)": 0.06702255,
+    "5 aspect (bellek ölçümü açık)": 0.0696645
+  }
+}

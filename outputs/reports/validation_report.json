@@ -1,0 +1,72 @@
+{
+  "rule_count": 46,
+  "total_checks": 143,
+  "passed": 135,
+  "failed": 8,
+  "failures": [
+    {
+      "method": "PCA.fit",
+      "param": "x",
+      "rule": "no_missing_values",
+      "phase": "pre",
+      "passed": false,
+      "message": "1 adet eksik değer (NaN) var"
+    },
+    {
+      "method": "PCA.fit",
+      "param": "*",
+      "rule": "n_components<=n_features",
+      "phase": "pre",
+      "passed": false,
+      "message": "bileşen sayısı (10) özellik sayısından (4) büyük olamaz"
+    },
+    {
+      "method": "PCA.transform",
+      "param": "*",
+      "rule": "is_fitted",
+      "phase": "pre",
+      "passed": false,
+      "message": "model henüz fit edilmedi; önce fit() çağrılmalı"
+    },
+    {
+      "method": "PCA.transform",
+      "param": "*",
+      "rule": "same_n_features",
+      "phase": "pre",
+      "passed": false,
+      "message": "model 4 özellikle eğitildi, 3 özellikli veri geldi"
+    },
+    {
+      "method": "PCA.fit",
+      "param": "x",
+      "rule": "is_2d_numeric",
+      "phase": "pre",
+      "passed": false,
+      "message": "matris dikdörtgen değil (satır 1)"
+    },
+    {
+      "method": "IrisDataLoader.standardize",
+      "param": "x",
+      "rule": "non_zero_variance",
+      "phase": "pre",
+      "passed": false,
+      "message": "0. sütunun varyansı sıfır (sabit sütun)"
+    },
+    {
+      "method": "PCA.fit",
+      "param": "*",
+      "rule": "valid_n_components",
+      "phase": "pre",
+      "passed": false,
+      "message": "varyans oranı (0, 1) aralığında olmalı, 1.5 verildi"
+    },
+    {
+      "method": "PCA.fit",
+      "param": "x",
+      "rule": "not_null",
+      "phase": "pre",
+      "passed": false,
+      "message": "değer null olamaz"
+    }
+  ]
+}

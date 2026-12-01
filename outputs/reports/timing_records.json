@@ -1,0 +1,425 @@
+[
+  {
+    "call_id": 2,
+    "method": "IrisDataLoader.load",
+    "depth": 1,
+    "wall_ms": 13.6733,
+    "cpu_ms": 15.625,
+    "success": true,
+    "started_at_epoch_ms": 1796150392187
+  },
+  {
+    "call_id": 3,
+    "method": "IrisDataLoader.describe",
+    "depth": 1,
+    "wall_ms": 18.4327,
+    "cpu_ms": 15.625,
+    "success": true,
+    "started_at_epoch_ms": 1796150392205
+  },
+  {
+    "call_id": 4,
+    "method": "IrisDataLoader.preprocess",
+    "depth": 1,
+    "wall_ms": 3.6293,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392225
+  },
+  {
+    "call_id": 5,
+    "method": "PCA.fit",
+    "depth": 1,
+    "wall_ms": 5.3827,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392234
+  },
+  {
+    "call_id": 6,
+    "method": "PCA.transform",
+    "depth": 1,
+    "wall_ms": 2.1483,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392240
+  },
+  {
+    "call_id": 8,
+    "method": "PCA.fit",
+    "depth": 2,
+    "wall_ms": 1.55,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392246
+  },
+  {
+    "call_id": 9,
+    "method": "PCA.reconstructionError",
+    "depth": 2,
+    "wall_ms": 2.4802,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392249
+  },
+  {
+    "call_id": 7,
+    "method": "PcaAnalyzer.verify",
+    "depth": 1,
+    "wall_ms": 8.6583,
+    "cpu_ms": 15.625,
+    "success": true,
+    "started_at_epoch_ms": 1796150392243
+  },
+  {
+    "call_id": 11,
+    "method": "PCA.cumulativeVarianceRatio",
+    "depth": 2,
+    "wall_ms": 0.0628,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392254
+  },
+  {
+    "call_id": 10,
+    "method": "PcaAnalyzer.componentsForVariance",
+    "depth": 1,
+    "wall_ms": 1.6056,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392253
+  },
+  {
+    "call_id": 13,
+    "method": "PCA.fit",
+    "depth": 2,
+    "wall_ms": 0.789,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392256
+  },
+  {
+    "call_id": 14,
+    "method": "PCA.reconstructionError",
+    "depth": 2,
+    "wall_ms": 0.4895,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392258
+  },
+  {
+    "call_id": 15,
+    "method": "PCA.fit",
+    "depth": 2,
+    "wall_ms": 0.7432,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392259
+  },
+  {
+    "call_id": 16,
+    "method": "PCA.reconstructionError",
+    "depth": 2,
+    "wall_ms": 0.4948,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392261
+  },
+  {
+    "call_id": 17,
+    "method": "PCA.fit",
+    "depth": 2,
+    "wall_ms": 0.672,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392261
+  },
+  {
+    "call_id": 18,
+    "method": "PCA.reconstructionError",
+    "depth": 2,
+    "wall_ms": 0.9074,
+    "cpu_ms": 15.625,
+    "success": true,
+    "started_at_epoch_ms": 1796150392263
+  },
+  {
+    "call_id": 19,
+    "method": "PCA.fit",
+    "depth": 2,
+    "wall_ms": 0.7423,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392264
+  },
+  {
+    "call_id": 20,
+    "method": "PCA.reconstructionError",
+    "depth": 2,
+    "wall_ms": 0.6094,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392266
+  },
+  {
+    "call_id": 12,
+    "method": "PcaAnalyzer.reconstructionErrors",
+    "depth": 1,
+    "wall_ms": 10.8179,
+    "cpu_ms": 15.625,
+    "success": true,
+    "started_at_epoch_ms": 1796150392256
+  },
+  {
+    "call_id": 21,
+    "method": "PcaAnalyzer.classSeparability",
+    "depth": 1,
+    "wall_ms": 24.5125,
+    "cpu_ms": 15.625,
+    "success": true,
+    "started_at_epoch_ms": 1796150392269
+  },
+  {
+    "call_id": 22,
+    "method": "ChartVisualizer.plotFeatureDistributions",
+    "depth": 1,
+    "wall_ms": 160.1504,
+    "cpu_ms": 171.875,
+    "success": true,
+    "started_at_epoch_ms": 1796150392294
+  },
+  {
+    "call_id": 23,
+    "method": "ChartVisualizer.plotCorrelationHeatmap",
+    "depth": 1,
+    "wall_ms": 25.3533,
+    "cpu_ms": 15.625,
+    "success": true,
+    "started_at_epoch_ms": 1796150392456
+  },
+  {
+    "call_id": 24,
+    "method": "ChartVisualizer.plotPairplot",
+    "depth": 1,
+    "wall_ms": 136.1643,
+    "cpu_ms": 140.625,
+    "success": true,
+    "started_at_epoch_ms": 1796150392482
+  },
+  {
+    "call_id": 25,
+    "method": "ChartVisualizer.plotScree",
+    "depth": 1,
+    "wall_ms": 31.5662,
+    "cpu_ms": 31.25,
+    "success": true,
+    "started_at_epoch_ms": 1796150392620
+  },
+  {
+    "call_id": 26,
+    "method": "ChartVisualizer.plotPca2d",
+    "depth": 1,
+    "wall_ms": 42.003,
+    "cpu_ms": 46.875,
+    "success": true,
+    "started_at_epoch_ms": 1796150392653
+  },
+  {
+    "call_id": 27,
+    "method": "ChartVisualizer.plotPca3d",
+    "depth": 1,
+    "wall_ms": 66.7975,
+    "cpu_ms": 62.5,
+    "success": true,
+    "started_at_epoch_ms": 1796150392696
+  },
+  {
+    "call_id": 28,
+    "method": "ChartVisualizer.plotBiplot",
+    "depth": 1,
+    "wall_ms": 74.3446,
+    "cpu_ms": 46.875,
+    "success": true,
+    "started_at_epoch_ms": 1796150392764
+  },
+  {
+    "call_id": 30,
+    "method": "PCA.loadings",
+    "depth": 2,
+    "wall_ms": 0.1143,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392842
+  },
+  {
+    "call_id": 29,
+    "method": "ChartVisualizer.plotLoadingsHeatmap",
+    "depth": 1,
+    "wall_ms": 26.9735,
+    "cpu_ms": 31.25,
+    "success": true,
+    "started_at_epoch_ms": 1796150392840
+  },
+  {
+    "call_id": 31,
+    "method": "ChartVisualizer.plotReconstructionError",
+    "depth": 1,
+    "wall_ms": 18.4639,
+    "cpu_ms": 15.625,
+    "success": true,
+    "started_at_epoch_ms": 1796150392868
+  },
+  {
+    "call_id": 33,
+    "method": "PCA.cumulativeVarianceRatio",
+    "depth": 2,
+    "wall_ms": 0.0149,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392889
+  },
+  {
+    "call_id": 34,
+    "method": "PCA.loadings",
+    "depth": 2,
+    "wall_ms": 0.012,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392889
+  },
+  {
+    "call_id": 32,
+    "method": "JsonResultExporter.export",
+    "depth": 1,
+    "wall_ms": 17.913,
+    "cpu_ms": 31.25,
+    "success": true,
+    "started_at_epoch_ms": 1796150392887
+  },
+  {
+    "call_id": 1,
+    "method": "IrisPcaPipeline.run",
+    "depth": 0,
+    "wall_ms": 725.2256,
+    "cpu_ms": 718.75,
+    "success": true,
+    "started_at_epoch_ms": 1796150392181
+  },
+  {
+    "call_id": 35,
+    "method": "PCA.cumulativeVarianceRatio",
+    "depth": 0,
+    "wall_ms": 0.0139,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392911
+  },
+  {
+    "call_id": 36,
+    "method": "IrisDataLoader.load",
+    "depth": 0,
+    "wall_ms": 0.5076,
+    "cpu_ms": 0.0,
+    "success": false,
+    "started_at_epoch_ms": 1796150392913
+  },
+  {
+    "call_id": 37,
+    "method": "IrisDataLoader.loadBuiltin",
+    "depth": 1,
+    "wall_ms": 1.9304,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392917
+  },
+  {
+    "call_id": 38,
+    "method": "PCA.fit",
+    "depth": 0,
+    "wall_ms": 0.6981,
+    "cpu_ms": 0.0,
+    "success": false,
+    "started_at_epoch_ms": 1796150392922
+  },
+  {
+    "call_id": 39,
+    "method": "PCA.fit",
+    "depth": 0,
+    "wall_ms": 0.4418,
+    "cpu_ms": 0.0,
+    "success": false,
+    "started_at_epoch_ms": 1796150392927
+  },
+  {
+    "call_id": 40,
+    "method": "PCA.transform",
+    "depth": 0,
+    "wall_ms": 0.3338,
+    "cpu_ms": 0.0,
+    "success": false,
+    "started_at_epoch_ms": 1796150392929
+  },
+  {
+    "call_id": 41,
+    "method": "PCA.fit",
+    "depth": 0,
+    "wall_ms": 0.432,
+    "cpu_ms": 0.0,
+    "success": true,
+    "started_at_epoch_ms": 1796150392932
+  },
+  {
+    "call_id": 42,
+    "method": "PCA.transform",
+    "depth": 0,
+    "wall_ms": 0.4413,
+    "cpu_ms": 0.0,
+    "success": false,
+    "started_at_epoch_ms": 1796150392932
+  },
+  {
+    "call_id": 43,
+    "method": "PCA.fit",
+    "depth": 0,
+    "wall_ms": 0.3823,
+    "cpu_ms": 0.0,
+    "success": false,
+    "started_at_epoch_ms": 1796150392934
+  },
+  {
+    "call_id": 44,
+    "method": "IrisDataLoader.standardize",
+    "depth": 0,
+    "wall_ms": 0.5923,
+    "cpu_ms": 0.0,
+    "success": false,
+    "started_at_epoch_ms": 1796150392936
+  },
+  {
+    "call_id": 45,
+    "method": "PCA.fit",
+    "depth": 0,
+    "wall_ms": 0.9776,
+    "cpu_ms": 0.0,
+    "success": false,
+    "started_at_epoch_ms": 1796150392938
+  },
+  {
+    "call_id": 46,
+    "method": "PCA.fit",
+    "depth": 0,
+    "wall_ms": 0.285,
+    "cpu_ms": 0.0,
+    "success": false,
+    "started_at_epoch_ms": 1796150392941
+  },
+  {
+    "call_id": 47,
+    "method": "ChartVisualizer.plotPerformance",
+    "depth": 0,
+    "wall_ms": 32.9995,
+    "cpu_ms": 31.25,
+    "success": true,
+    "started_at_epoch_ms": 1796150392947
+  }
+]

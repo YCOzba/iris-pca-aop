@@ -1,0 +1,81 @@
+{
+  "total_errors": 9,
+  "by_type": {
+    "DataLoadException": 1,
+    "DataValidationException": 8
+  },
+  "records": [
+    {
+      "time": "2026-12-01T21:39:52.916354600",
+      "method": "IrisDataLoader.load",
+      "type": "DataLoadException",
+      "message": "veri dosyası bulunamadı: olmayan_dosya.csv",
+      "handling": "fallback:loadBuiltin",
+      "attempts": 1
+    },
+    {
+      "time": "2026-12-01T21:39:52.923854800",
+      "method": "PCA.fit",
+      "type": "DataValidationException",
+      "message": "'x' için 'no_missing_values' kuralı ihlal edildi: 1 adet eksik değer (NaN) var",
+      "handling": "propagated",
+      "attempts": 1
+    },
+    {
+      "time": "2026-12-01T21:39:52.928354800",
+      "method": "PCA.fit",
+      "type": "DataValidationException",
+      "message": "'*' için 'n_components<=n_features' kuralı ihlal edildi: bileşen sayısı (10) özellik sayısından (4) büyük olamaz",
+      "handling": "propagated",
+      "attempts": 1
+    },
+    {
+      "time": "2026-12-01T21:39:52.930604600",
+      "method": "PCA.transform",
+      "type": "DataValidationException",
+      "message": "'*' için 'is_fitted' kuralı ihlal edildi: model henüz fit edilmedi; önce fit() çağrılmalı",
+      "handling": "propagated",
+      "attempts": 1
+    },
+    {
+      "time": "2026-12-01T21:39:52.933604700",
+      "method": "PCA.transform",
+      "type": "DataValidationException",
+      "message": "'*' için 'same_n_features' kuralı ihlal edildi: model 4 özellikle eğitildi, 3 özellikli veri geldi",
+      "handling": "propagated",
+      "attempts": 1
+    },
+    {
+      "time": "2026-12-01T21:39:52.935104500",
+      "method": "PCA.fit",
+      "type": "DataValidationException",
+      "message": "'x' için 'is_2d_numeric' kuralı ihlal edildi: matris dikdörtgen değil (satır 1)",
+      "handling": "propagated",
+      "attempts": 1
+    },
+    {
+      "time": "2026-12-01T21:39:52.937355700",
+      "method": "IrisDataLoader.standardize",
+      "type": "DataValidationException",
+      "message": "'x' için 'non_zero_variance' kuralı ihlal edildi: 0. sütunun varyansı sıfır (sabit sütun)",
+      "handling": "propagated",
+      "attempts": 1
+    },
+    {
+      "time": "2026-12-01T21:39:52.940390700",
+      "method": "PCA.fit",
+      "type": "DataValidationException",
+      "message": "'*' için 'valid_n_components' kuralı ihlal edildi: varyans oranı (0, 1) aralığında olmalı, 1.5 verildi",
+      "handling": "propagated",
+      "attempts": 1
+    },
+    {
+      "time": "2026-12-01T21:39:52.941890600",
+      "method": "PCA.fit",
+      "type": "DataValidationException",
+      "message": "'x' için 'not_null' kuralı ihlal edildi: değer null olamaz",
+      "handling": "propagated",
+      "attempts": 1
+    }
+  ]
+}
