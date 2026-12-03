@@ -16,8 +16,7 @@ Proje **saf Java** ile yazılmıştır; harici kütüphane gerektirmez. PCA mate
 > | Mehmet Akif GÖK | 1250505047 |
 > | Yağız Çınar ÖZBAKIR | 1250505057 |
 >
-> **Ders:** Nesneye Yönelik Programlama &nbsp;•&nbsp; **Video:** _YouTube bağlantısı eklenecek_
-
+> **Ders:** Nesneye Yönelik Programlama &nbsp;•&nbsp; **Video:** https://youtu.be/dokNUPapwMY
 ---
 
 ## İçindekiler
